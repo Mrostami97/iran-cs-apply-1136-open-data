@@ -1,0 +1,51 @@
+﻿rank,university,applied,accepted,rejected,acceptance_rate_pct,funded,funding_share_pct,phd_accepted,msc_accepted
+1,University of Waterloo,53,27,26,50.9,16,59.3,9,18
+2,Simon Fraser University (SFU),50,23,27,46.0,16,69.6,4,19
+3,University of British Columbia (UBC),54,19,35,35.2,16,84.2,3,16
+4,EPFL (Switzerland),40,19,21,47.5,6,31.6,13,6
+5,University of Southern California (USC),32,15,17,46.9,9,60.0,15,0
+6,University of Toronto,59,12,47,20.3,5,41.7,4,8
+7,ETH Zurich (Switzerland),23,12,11,52.2,5,41.7,4,8
+8,McGill University,24,11,13,45.8,5,45.5,1,10
+9,UC Irvine (UCI),18,11,7,61.1,7,63.6,11,0
+10,University of Alberta,34,10,24,29.4,9,90.0,1,9
+11,Saarland / Max Planck (Germany),15,9,6,60.0,0,0.0,5,4
+12,Rice University,15,9,6,60.0,7,77.8,9,0
+13,UC San Diego (UCSD),31,8,23,25.8,4,50.0,8,0
+14,York University,23,8,15,34.8,5,62.5,1,7
+15,University of Calgary,10,8,2,80.0,5,62.5,0,8
+16,UIUC,19,7,12,36.8,3,42.9,6,1
+17,Politecnico di Milano (Italy),17,7,10,41.2,1,14.3,0,7
+18,UC Santa Barbara (UCSB),16,7,9,43.8,4,57.1,7,0
+19,Stony Brook University,12,7,5,58.3,4,57.1,5,2
+20,Boston University,18,6,12,33.3,2,33.3,6,0
+21,Northeastern University,13,6,7,46.2,1,16.7,5,1
+22,UCR,9,6,3,66.7,5,83.3,6,0
+23,UC Davis,8,6,2,75.0,5,83.3,6,0
+24,Concordia University,6,6,0,100.0,4,66.7,0,6
+25,Western University (Canada),15,5,10,33.3,2,40.0,1,4
+26,Cornell University,12,5,7,41.7,4,80.0,4,1
+27,New York University (NYU),17,4,13,23.5,3,75.0,4,0
+28,IST Austria,16,4,12,25.0,2,50.0,4,0
+29,University of Pennsylvania,8,4,4,50.0,2,50.0,4,0
+30,Georgia Tech,7,4,3,57.1,1,25.0,4,0
+31,UMass Amherst,5,4,1,80.0,2,50.0,3,1
+32,University of Manitoba,4,4,0,100.0,2,50.0,0,4
+33,University of Wisconsin,4,4,0,100.0,1,25.0,4,0
+34,MIT,17,3,14,17.6,1,33.3,2,1
+35,UCLA,13,3,10,23.1,3,100.0,3,0
+36,University of Maryland (UMD),9,3,6,33.3,2,66.7,2,1
+37,University of Michigan,9,3,6,33.3,2,66.7,2,1
+38,Northwestern,5,3,2,60.0,2,66.7,3,0
+39,Johns Hopkins University,5,3,2,60.0,3,100.0,3,0
+40,Pennsylvania State University,4,3,1,75.0,1,33.3,3,0
+41,University of Ottawa,3,3,0,100.0,2,66.7,1,2
+42,Kingston,3,3,0,100.0,0,0.0,0,3
+43,University of Central Florida (UCF),3,3,0,100.0,1,33.3,3,0
+44,UT Austin,6,2,4,33.3,1,50.0,2,0
+45,McMaster University,6,2,4,33.3,1,50.0,1,1
+46,TU Delft (Netherlands),5,2,3,40.0,2,100.0,0,2
+47,University of Utah,4,2,2,50.0,1,50.0,1,1
+48,University of Virginia,4,2,2,50.0,2,100.0,2,0
+49,University of Cambridge (UK),4,2,2,50.0,1,50.0,2,0
+50,UCSC,4,2,2,50.0,2,100.0,2,0

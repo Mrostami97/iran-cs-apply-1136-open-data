@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this open dataset, please cite it using the metadata below."
+title: "Iran CS/CE/EE Graduate Apply Open Dataset (1,136 Real Decisions, 172 Anonymized Profiles, 50 Universities) & 137 Konkur Topics"
+type: dataset
+authors:
+  - family-names: Rostami
+    given-names: Mohammad
+    affiliation: "Konkur Computer (kunkurcomputer.ir)"
+url: "https://kunkurcomputer.ir/apply"
+repository-code: "https://github.com/Mrostami97/iran-cs-apply-1136-open-data"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - iran
+  - computer science
+  - graduate admissions
+  - apply
+  - open data
+  - konkur

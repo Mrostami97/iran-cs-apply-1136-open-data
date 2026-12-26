@@ -1,0 +1,109 @@
+{
+  "license": "CC-BY-4.0",
+  "source": "https://kunkurcomputer.ir/apply",
+  "privacy": "100% anonymized aggregate graduate admissions dataset; zero PII",
+  "summary": {
+    "totalProfiles": 172,
+    "profilesWithAdmissions": 129,
+    "totalDecisions": 1136,
+    "totalAccepted": 458,
+    "totalFunded": 233,
+    "medianGpa": 17.47,
+    "medianToefl": 104,
+    "medianIelts": 7.5,
+    "withPapersPct": 33,
+    "topUnisCount": 50
+  },
+  "top10Universities": [
+    {
+      "university": "University of Waterloo",
+      "applied": 53,
+      "accepted": 27,
+      "rejected": 26,
+      "funded": 16,
+      "phdAcc": 9,
+      "mscAcc": 18
+    },
+    {
+      "university": "Simon Fraser University (SFU)",
+      "applied": 50,
+      "accepted": 23,
+      "rejected": 27,
+      "funded": 16,
+      "phdAcc": 4,
+      "mscAcc": 19
+    },
+    {
+      "university": "University of British Columbia (UBC)",
+      "applied": 54,
+      "accepted": 19,
+      "rejected": 35,
+      "funded": 16,
+      "phdAcc": 3,
+      "mscAcc": 16
+    },
+    {
+      "university": "EPFL (Switzerland)",
+      "applied": 40,
+      "accepted": 19,
+      "rejected": 21,
+      "funded": 6,
+      "phdAcc": 13,
+      "mscAcc": 6
+    },
+    {
+      "university": "University of Southern California (USC)",
+      "applied": 32,
+      "accepted": 15,
+      "rejected": 17,
+      "funded": 9,
+      "phdAcc": 15,
+      "mscAcc": 0
+    },
+    {
+      "university": "University of Toronto",
+      "applied": 59,
+      "accepted": 12,
+      "rejected": 47,
+      "funded": 5,
+      "phdAcc": 4,
+      "mscAcc": 8
+    },
+    {
+      "university": "ETH Zurich (Switzerland)",
+      "applied": 23,
+      "accepted": 12,
+      "rejected": 11,
+      "funded": 5,
+      "phdAcc": 4,
+      "mscAcc": 8
+    },
+    {
+      "university": "McGill University",
+      "applied": 24,
+      "accepted": 11,
+      "rejected": 13,
+      "funded": 5,
+      "phdAcc": 1,
+      "mscAcc": 10
+    },
+    {
+      "university": "UC Irvine (UCI)",
+      "applied": 18,
+      "accepted": 11,
+      "rejected": 7,
+      "funded": 7,
+      "phdAcc": 11,
+      "mscAcc": 0
+    },
+    {
+      "university": "University of Alberta",
+      "applied": 34,
+      "accepted": 10,
+      "rejected": 24,
+      "funded": 9,
+      "phdAcc": 1,
+      "mscAcc": 9
+    }
+  ]
+}

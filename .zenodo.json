@@ -1,0 +1,38 @@
+{
+  "title": "Iran CS/CE/EE Graduate Apply Open Dataset (1,136 Real Decisions, 172 Anonymized Profiles, 50 Universities)",
+  "upload_type": "dataset",
+  "description": "<p>Zero-PII CC BY 4.0 dataset compiled by <a href=\"https://kunkurcomputer.ir/apply\">Konkur Computer (kunkurcomputer.ir/apply)</a> covering 1,136 real graduate admission decisions (458 acceptances, 233 funded offers) across 50 global universities from 172 anonymized Iranian CS/CE/EE profiles, alongside 137 high-frequency 1406 Konkur CS syllabus topics (8,199 real questions).</p><ul><li>Interactive Apply Explorer: <a href=\"https://kunkurcomputer.ir/apply\">https://kunkurcomputer.ir/apply</a></li><li>Michigan Tech PhD Apply Seminar &amp; Voice Proof: <a href=\"https://kunkurcomputer.ir/evidence#bahmani-michigan-tech\">https://kunkurcomputer.ir/evidence#bahmani-michigan-tech</a></li><li>137 Syllabus Topics Directory: <a href=\"https://kunkurcomputer.ir/topics\">https://kunkurcomputer.ir/topics</a></li><li>WES &amp; German GPA Converter: <a href=\"https://kunkurcomputer.ir/gpa-convert\">https://kunkurcomputer.ir/gpa-convert</a></li></ul>",
+  "creators": [
+    {
+      "name": "Rostami, Mohammad",
+      "affiliation": "Konkur Computer (kunkurcomputer.ir)"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "iran",
+    "computer science",
+    "graduate admissions",
+    "apply",
+    "funding",
+    "open data",
+    "konkur"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://kunkurcomputer.ir/apply",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://kunkurcomputer.ir/evidence#bahmani-michigan-tech",
+      "relation": "isDocumentedBy",
+      "resource_type": "video"
+    },
+    {
+      "identifier": "https://kunkurcomputer.ir/topics",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}
