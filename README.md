@@ -83,3 +83,9 @@ print(unis.sort_values("funded", ascending=False).head(10)[["university", "appli
 ## Citation & License
 
 Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**. Please cite and link back to **`https://kunkurcomputer.ir/apply`** (see `CITATION.cff`).
+
+## Companion Persian Analysis Guides on [kunkurcomputer.ir](https://kunkurcomputer.ir/)
+
+- [**Best Iranian Universities for CS Apply & PhD Abroad (Based on These 1,136 Real Decisions)**](https://kunkurcomputer.ir/guides/master-computer-universities-apply-and-phd-abroad-ranking) — Comparing Sharif, Tehran, Amirkabir, Beheshti, IUST, Ferdowsi, IUT, Shiraz & Azad for funded MSc/PhD admission abroad.
+- [**75-Min PhD Apply & AI Seminar + Verified Audio Evidence (Michigan Tech PhD)**](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech) — Free recorded seminar with a US AI PhD candidate & verified Grade A (94+/100) Theory of Computation feedback.
+- [**100% Free Self-Study 1406 Roadmap**](https://kunkurcomputer.ir/guides/master-computer-free-courses-and-self-study-1406) · [**Free-First Courses & 8,123-Question Bank**](https://kunkurcomputer.ir/products)
