@@ -4,6 +4,9 @@
 [![PhD Apply Seminar](https://img.shields.io/badge/PhD%20Apply%20Seminar-Michigan%20Tech%20PhD-2563eb?style=flat-square)](https://kunkurcomputer.ir/evidence#bahmani-michigan-tech)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Mrostami97/iran-cs-apply-1136-open-data/blob/main/notebooks/iran_cs_apply_1136_eda.ipynb)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Summary-0f766e?style=flat-square)](https://mrostami97.github.io/iran-cs-apply-1136-open-data/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Dataset-20beff?style=flat-square)](https://www.kaggle.com/datasets/muhammadrostami/iran-cs-apply-1136-decisions-and-137-konkur-topics)
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Dataset-ffd21e?style=flat-square)](https://huggingface.co/datasets/error1997/iran-cs-apply-1136-decisions)
+[![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-25643550-1682d4?style=flat-square)](https://zenodo.org/records/25643550)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey?style=flat-square)](./LICENSE)
 
 **دیتاست باز و ۱۰۰٪ ناشناس آمار واقعی اپلای مهندسی کامپیوتر، علوم کامپیوتر و برق ایران** — منتشرشده توسط [**کنکور کامپیوتر (kunkurcomputer.ir)**](https://kunkurcomputer.ir/).
